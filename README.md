@@ -1,4 +1,3 @@
-# RAViL-Mamba
-
+# GeoLACS
 
 
