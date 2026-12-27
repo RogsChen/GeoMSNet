@@ -1618,8 +1618,8 @@ def build_parser():
     parser.add_argument("--runs", type=int, default=1,
                         help="Use 1 for debugging; use 10 for final paper statistics.")
     parser.add_argument("--test_freq", type=int, default=5)
-    parser.add_argument("--num_epoch", type=int, default=10)
-    parser.add_argument("--learning_rate", type=float, default=1e-4)
+    parser.add_argument("--num_epoch", type=int, default=500)
+    parser.add_argument("--learning_rate", type=float, default=5e-4)
     parser.add_argument("--gamma", type=float, default=0.9)
     parser.add_argument("--weight_decay", type=float, default=0.0)
     parser.add_argument("--cuda", type=int, default=0)
